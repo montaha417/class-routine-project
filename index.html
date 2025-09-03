@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Timetable</title>
+  <style>
+    body {
+      font-family: "Courier New", Courier, monospace;
+      background-color: white;   
+      color: purple;             
+      padding: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 800px;
+      margin: auto;
+      background-color: white;   
+      color: purple;             
+    }
+    th, td {
+      border: 2px solid purple;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #f9f3fc; 
+    }
+    td:empty {
+      background-color: #f9f3fc; /* Very light purple for empty cells */
+    }
+    h2 {
+      text-align: center;
+      color: purple;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Class Timetable</h2>
+
+  <table>
+    <tr>
+      <th>TIME</th>
+      <th>SAT</th>
+      <th>SUN</th>
+      <th>MON</th>
+      <th>TUE</th>
+      <th>WED</th>
+    </tr>
+    <tr>
+      <td>8:20</td>
+      <td>MDP</td>
+      <td rowspan="2">EEE Lab</td>
+      <td rowspan="2">Compiler</td>
+      <td rowspan="2">Tools</td>
+      <td>-------</td>
+    </tr>
+    <tr>
+      <td>9:10</td>
+      <td>Compiler</td>
+            <td>EEE</td>
+</tr>
+    <tr>
+      <td>10:00</td>
+      <td rowspan="2">Micro</td>
+      <td rowspan="2">Micro</td>
+      <td rowspan="2">Architecture</td>
+      <td>Compiler Lab</td>
+                  <td>system</td>
+
+    </tr>
+    <tr>
+      <td>10:50</td>
+            <td>Architecture</td>
+      <td>Compiler Lab</td>
+</tr>
+    <tr>
+      <td>11:40</td>
+      <td colspan="2">URED</td>
+      <td>Tools</td>
+      <td>Micro Lab</td>
+            <td>System</td>
+
+    </tr>
+    <tr>
+      <td>12:30</td>
+      <td>-------</td>
+      <td>System</td>
+      <td colspan="2"> Micro Lab</td>
+      <td>EEE</td>
+    </tr>
+  </table>
+
+  <audio src="./running-night-393139.mp3"></audio>
+</body>
+</html>
